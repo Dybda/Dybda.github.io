@@ -214,6 +214,18 @@ Disallow: /
 User-agent: Factset_spyderbot
 Disallow: /
 
+User-agent: MistralAI-User
+Disallow: /
+
+User-agent: ICC-Crawler
+Disallow: /
+
+User-agent: DeepSeekBot
+Disallow: /
+
+User-agent: Manus-User
+Disallow: /
+
 # ----------------------------------------------------------------------
 # Everyone else (search engines, link previews, etc.)
 # ----------------------------------------------------------------------
